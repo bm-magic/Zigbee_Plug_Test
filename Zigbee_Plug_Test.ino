@@ -160,6 +160,7 @@ initTouch();
   Serial.println("[INFO] Messwert-Callback registriert");
   Serial.println("[INFO] Coordinator gestartet");
   zeigeZigbeeNachbarn();
+  plugAdresseAbfragen();
 }
 
 /* --------------------------------------------------
